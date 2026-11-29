@@ -18,6 +18,7 @@ repository is upstream.
 |---|---|---|
 | csCMake presets: the fork built with the csCMake presets on every platform | `CMakePresets.json`, `csCMakeProjectSetup.json` | Built with the csCMake presets (replace upstream's development presets); macOS 13.3 |
 | cscosine/: where the fork comes from | `cscosine/README.md`, `CHANGELOG.md` | Where the fork comes from, what we change, why |
+| Built at C++17 | `csCMakeProjectSetup.json` | The library at its consumers' standard: upstream builds at the compiler's default (C++14 for Clang 14, MSVC, AppleClang), and then the library lacks what the headers of a C++17 consumer expect (`StringMaker<std::string_view>::convert`: undefined at link) |
 
 Upstream's `.github/` stays as it is: GitHub Actions is disabled on this repository.
 
